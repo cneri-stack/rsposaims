@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/C:/Users/User/Documents/NetBeansProjects/rsposaims/src/rsposaims/Product.java</file>
+            <file>file:/C:/Users/User/Documents/NetBeansProjects/rsposaims/src/rsposaims/CustomerDAO.java</file>
+            <file>file:/C:/Users/User/Documents/NetBeansProjects/rsposaims/src/rsposaims/ProductDAO.java</file>
+            <file>file:/C:/Users/User/Documents/NetBeansProjects/rsposaims/src/rsposaims/SalesDAO.java</file>
+            <file>file:/C:/Users/User/Documents/NetBeansProjects/rsposaims/src/rsposaims/AccountDAO.java</file>
+            <file>file:/C:/Users/User/Documents/NetBeansProjects/rsposaims/src/rsposaims/CategoryDAO.java</file>
+            <file>file:/C:/Users/User/Documents/NetBeansProjects/rsposaims/src/rsposaims/AccountDAOImpl.java</file>
+            <file>file:/C:/Users/User/Documents/NetBeansProjects/rsposaims/src/rsposaims/CategoryDAOImpl.java</file>
+            <file>file:/C:/Users/User/Documents/NetBeansProjects/rsposaims/src/rsposaims/CustomerDAOImpl.java</file>
+            <file>file:/C:/Users/User/Documents/NetBeansProjects/rsposaims/src/rsposaims/ProductDAOImpl.java</file>
+            <file>file:/C:/Users/User/Documents/NetBeansProjects/rsposaims/src/rsposaims/SalesDAOImpl.java</file>
+            <file>file:/C:/Users/User/Documents/NetBeansProjects/rsposaims/src/rsposaims/Main.java</file>
+            <file>file:/C:/Users/User/Documents/NetBeansProjects/rsposaims/src/rsposaims/Customer.java</file>
+            <file>file:/C:/Users/User/Documents/NetBeansProjects/rsposaims/src/rsposaims/Account.java</file>
+            <file>file:/C:/Users/User/Documents/NetBeansProjects/rsposaims/src/rsposaims/Sales.java</file>
+            <file>file:/C:/Users/User/Documents/NetBeansProjects/rsposaims/src/rsposaims/Category.java</file>
+            <file>file:/C:/Users/User/Documents/NetBeansProjects/rsposaims/src/rsposaims/FrmMain.java</file>
+            <file>file:/C:/Users/User/Documents/NetBeansProjects/rsposaims/src/rsposaims/FrmAddCus.java</file>
+            <file>file:/C:/Users/User/Documents/NetBeansProjects/rsposaims/src/rsposaims/FrmEditCus.java</file>
+            <file>file:/C:/Users/User/Documents/NetBeansProjects/rsposaims/src/rsposaims/FrmAddProd.java</file>
+            <file>file:/C:/Users/User/Documents/NetBeansProjects/rsposaims/src/rsposaims/FrmEditProd.java</file>
+            <file>file:/C:/Users/User/Documents/NetBeansProjects/rsposaims/src/rsposaims/FrmAddCategory.java</file>
+            <file>file:/C:/Users/User/Documents/NetBeansProjects/rsposaims/src/rsposaims/FrmEditCategory.java</file>
+            <file>file:/C:/Users/User/Documents/NetBeansProjects/rsposaims/src/rsposaims/FrmAddTransaction.java</file>
+            <file>file:/C:/Users/User/Documents/NetBeansProjects/rsposaims/src/rsposaims/FrmAddPayment.java</file>
+            <file>file:/C:/Users/User/Documents/NetBeansProjects/rsposaims/src/rsposaims/Payment.java</file>
+            <file>file:/C:/Users/User/Documents/NetBeansProjects/rsposaims/src/rsposaims/PaymentDAO.java</file>
+            <file>file:/C:/Users/User/Documents/NetBeansProjects/rsposaims/src/rsposaims/PaymentDAOImpl.java</file>
+            <file>file:/C:/Users/User/Documents/NetBeansProjects/rsposaims/src/rsposaims/FrmAddAccount.java</file>
+            <file>file:/C:/Users/User/Documents/NetBeansProjects/rsposaims/src/rsposaims/FrmEditAcc.java</file>
+            <file>file:/C:/Users/User/Documents/NetBeansProjects/rsposaims/src/rsposaims/FrmLogin.java</file>
+        </group>
+    </open-files>
+</project-private>
