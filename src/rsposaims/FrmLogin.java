@@ -38,9 +38,9 @@ public class FrmLogin extends javax.swing.JDialog {
         jLabel2 = new javax.swing.JLabel();
         jLabel3 = new javax.swing.JLabel();
         btnConfirmedLogin = new javax.swing.JButton();
-        tfPasswordEnter = new javax.swing.JTextField();
-        tfPasswordConfirmed = new javax.swing.JTextField();
         tfLoginClose = new javax.swing.JButton();
+        pfPasswordEnter = new javax.swing.JPasswordField();
+        pfPasswordConfirmed = new javax.swing.JPasswordField();
 
         setDefaultCloseOperation(javax.swing.WindowConstants.DISPOSE_ON_CLOSE);
 
@@ -68,20 +68,20 @@ public class FrmLogin extends javax.swing.JDialog {
                 .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
                     .addGroup(layout.createSequentialGroup()
                         .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-                            .addComponent(jLabel2)
-                            .addComponent(jLabel3))
-                        .addGap(24, 24, 24)
-                        .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-                            .addComponent(tfPasswordEnter)
-                            .addComponent(tfPasswordConfirmed, javax.swing.GroupLayout.DEFAULT_SIZE, 291, Short.MAX_VALUE)))
-                    .addGroup(layout.createSequentialGroup()
-                        .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
                             .addComponent(jLabel1)
                             .addGroup(layout.createSequentialGroup()
                                 .addComponent(btnConfirmedLogin)
                                 .addGap(18, 18, 18)
                                 .addComponent(tfLoginClose)))
-                        .addGap(0, 0, Short.MAX_VALUE)))
+                        .addGap(0, 0, Short.MAX_VALUE))
+                    .addGroup(layout.createSequentialGroup()
+                        .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                            .addComponent(jLabel2)
+                            .addComponent(jLabel3))
+                        .addGap(34, 34, 34)
+                        .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                            .addComponent(pfPasswordEnter)
+                            .addComponent(pfPasswordConfirmed, javax.swing.GroupLayout.DEFAULT_SIZE, 281, Short.MAX_VALUE))))
                 .addContainerGap())
         );
         layout.setVerticalGroup(
@@ -92,11 +92,11 @@ public class FrmLogin extends javax.swing.JDialog {
                 .addGap(26, 26, 26)
                 .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
                     .addComponent(jLabel2)
-                    .addComponent(tfPasswordEnter, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
+                    .addComponent(pfPasswordEnter, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
                 .addGap(18, 18, 18)
                 .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
                     .addComponent(jLabel3)
-                    .addComponent(tfPasswordConfirmed, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
+                    .addComponent(pfPasswordConfirmed, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
                 .addGap(18, 18, 18)
                 .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
                     .addComponent(btnConfirmedLogin)
@@ -110,8 +110,8 @@ public class FrmLogin extends javax.swing.JDialog {
 
     private void btnConfirmedLoginActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnConfirmedLoginActionPerformed
         // TODO add your handling code here:
-        String pass = tfPasswordEnter.getText();
-        String confirm = tfPasswordConfirmed.getText();
+        String pass = new String(pfPasswordEnter.getPassword());
+        String confirm = new String(pfPasswordConfirmed.getPassword());
 
         if (pass.isEmpty() || confirm.isEmpty()) {
             JOptionPane.showMessageDialog(this, "Please enter and confirm your password.", "Validation", JOptionPane.WARNING_MESSAGE);
@@ -122,12 +122,12 @@ public class FrmLogin extends javax.swing.JDialog {
             JOptionPane.showMessageDialog(this, "Password and Confirm Password do not match.", "Validation", JOptionPane.WARNING_MESSAGE);
             return;
         }
-
+        
         if (this.accountDAOImpl == null) {
             JOptionPane.showMessageDialog(this, "Account database not available.", "Error", JOptionPane.ERROR_MESSAGE);
             return;
         }
-        
+
         for (Account acc : this.accountDAOImpl.getAllAccounts()) {
             if (acc.getPassword().equals(pass)) {
                 this.authenticatedAccount = acc;
@@ -137,8 +137,8 @@ public class FrmLogin extends javax.swing.JDialog {
         }
 
         JOptionPane.showMessageDialog(this, "Unauthorized: Password does not match any registered account.", "Access Denied", JOptionPane.ERROR_MESSAGE);
-        tfPasswordEnter.setText("");
-        tfPasswordConfirmed.setText("");
+        pfPasswordEnter.setText("");
+        pfPasswordConfirmed.setText("");
     }//GEN-LAST:event_btnConfirmedLoginActionPerformed
 
     private void tfLoginCloseActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_tfLoginCloseActionPerformed
@@ -199,8 +199,8 @@ public class FrmLogin extends javax.swing.JDialog {
     private javax.swing.JLabel jLabel1;
     private javax.swing.JLabel jLabel2;
     private javax.swing.JLabel jLabel3;
+    private javax.swing.JPasswordField pfPasswordConfirmed;
+    private javax.swing.JPasswordField pfPasswordEnter;
     private javax.swing.JButton tfLoginClose;
-    private javax.swing.JTextField tfPasswordConfirmed;
-    private javax.swing.JTextField tfPasswordEnter;
     // End of variables declaration//GEN-END:variables
 }
